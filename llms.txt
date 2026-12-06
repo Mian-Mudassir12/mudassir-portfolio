@@ -1,12 +1,13 @@
 # Muhammad Mudassir Shahbaz
 
-> Portfolio of Muhammad Mudassir Shahbaz, a full-stack web developer in Pakistan. React websites, Shopify and WooCommerce stores, WordPress sites, business automations, and AI call agents for small businesses and nonprofits.
+> Portfolio of Muhammad Mudassir Shahbaz, also known as Mudassir Shahbaz, Mian Mudassir Shahbaz and Mian Mudassir. He is a full stack web developer and automation engineer in Pakistan. React websites, Shopify and WooCommerce stores, WordPress sites, business automations, and AI call agents for small businesses and nonprofits.
 
 ## About
 
-- [Portfolio home](https://www.mudassirshahbaz.me/): Full-stack web developer based in Pakistan. Founder of ORVIA.
-- [GitHub](https://github.com/Mian-Mudassir12): Open-source projects and code.
-- [LinkedIn](https://www.linkedin.com/in/mudassir-shahbaz): Professional profile.
+- [Portfolio home](https://www.mudassirshahbaz.me/): Official portfolio of Muhammad Mudassir Shahbaz. Full stack web developer based in Pakistan. Founder of ORVIA.
+- [GitHub](https://github.com/Mian-Mudassir12): Official GitHub profile of Muhammad Mudassir Shahbaz.
+- [LinkedIn](https://www.linkedin.com/in/mudassir-shahbaz): Professional profile of Muhammad Mudassir Shahbaz.
+- [Himalayas](https://himalayas.app/@muhammadmudassirshah1): Remote work profile of Muhammad Mudassir Shahbaz.
 
 ## Services
 
@@ -21,7 +22,8 @@
 - [Form Backend](https://form-backend-tool.vercel.app/): Form backend service for websites, built on Supabase with email and WhatsApp notifications.
 - [Peace In War](https://peaceinwarclothing.com/): WooCommerce streetwear store in the United States.
 - [Allied School Management System](https://alliedschool4gd.vercel.app/): School management system with attendance, fees, and reporting.
-- [Sleep Heaven](https://sleep-heaven.netlify.app/): Furniture ordering website.
+- [Kah-Nur Attendance System](https://kahnurattendance.vercel.app/): Biometric and QR attendance system with reports.
+- [Sleep Heaven](https://sleepheaven.vercel.app/): Furniture ordering website.
 - [ORVIA](https://orvia-dev.vercel.app/): Web development agency website.
 
 ## Contact
