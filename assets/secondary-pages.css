@@ -108,3 +108,31 @@ html,body{overflow-x:clip}
 .secondary-footer-bottom{flex-wrap:wrap;row-gap:16px}
 .secondary-signoff{margin-left:auto}
 .secondary-footer{padding-left:6px!important;padding-right:6px!important}
+
+/* Homepage signature footer, identical on every secondary page. */
+:root{--g:clamp(20px,4.4vw,72px)}
+.signature-footer{display:block!important;position:relative;width:100vw;max-width:none!important;box-sizing:border-box;margin:0 0 0 calc(50% - 50vw)!important;padding:22px var(--g) 20px!important;overflow:hidden;border:0!important;border-top:1px solid rgba(225,157,105,.22)!important;border-radius:0!important;background:#0d0b09!important;box-shadow:none!important;color:var(--fg);font-family:Inter,system-ui,Arial,sans-serif;letter-spacing:normal;text-transform:none}
+.signature-info{position:relative;display:grid;grid-template-columns:minmax(245px,1.15fr) minmax(330px,1.4fr) auto minmax(210px,1fr);align-items:center;gap:clamp(12px,1.4vw,22px);min-height:54px;padding:0 0 12px;border-bottom:1px solid rgba(238,229,216,.16)}
+.signature-info:after{content:"";position:absolute;left:0;bottom:-1px;width:13%;height:1px;background:#d47b43;box-shadow:0 0 8px rgba(212,123,67,.55)}
+.signature-left{display:flex;align-items:center;gap:14px;min-width:0}
+.signature-ms{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border:1px solid #c77b4d;border-radius:10px;color:#e8a171;font:500 .92rem "DM Mono",monospace;text-decoration:none;transition:transform .25s ease,background .25s ease,color .25s ease}
+.signature-ms:hover{background:#d9855b;color:#17110d;transform:rotate(-6deg) scale(1.06)}
+.signature-copyright{padding-left:14px;border-left:1px solid rgba(238,229,216,.2);color:#c1b9b0;font-size:clamp(.62rem,.78vw,.8rem);white-space:nowrap}
+.signature-footer nav{position:static;top:auto;z-index:auto;background:none;backdrop-filter:none;border:0;padding:0;font:inherit;letter-spacing:normal;text-transform:none}
+.signature-pages{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;white-space:nowrap}
+.signature-pages a{position:relative;padding:9px 15px;border:1px solid rgba(238,229,216,.16);border-radius:99px;color:#e8dfd2;font:500 clamp(.57rem,.68vw,.72rem) "DM Mono",monospace;letter-spacing:.07em;text-decoration:none;overflow:hidden;transition:color .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+.signature-pages a:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#b85c2e,#e59a63);transform:translateY(101%);transition:transform .3s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.signature-pages a:hover{color:#17110d;border-color:#e59a63;transform:translateY(-3px);box-shadow:0 10px 24px rgba(184,92,46,.35)}
+.signature-pages a:hover:before{transform:translateY(0)}
+.signature-social{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.25vw,20px);padding:0 clamp(12px,1.2vw,18px);border-left:1px solid rgba(238,229,216,.17);border-right:1px solid rgba(238,229,216,.17)}
+.signature-social a{display:grid;place-items:center;width:38px;height:38px;padding:0;color:#eee9e1;border:1px solid rgba(238,229,216,.16);border-radius:50%;text-decoration:none;transition:color .22s ease,transform .22s ease,border-color .22s ease,background .22s ease}
+.signature-social svg{display:block;width:19px;height:19px}
+.signature-social a:hover{color:#df8952;border-color:#e59a63;background:rgba(217,133,91,.14);transform:translateY(-3px) scale(1.06)}
+.signature-location{justify-self:end;color:#bdb5ac;font-size:clamp(.58rem,.72vw,.76rem);letter-spacing:.06em;white-space:nowrap}
+.signature-location i{padding:0 .45em;color:#d68a58;font-style:normal}
+.signature-name{display:block;width:100%;margin:clamp(24px,3vw,40px) 0 0;padding:0 0 .08em;text-align:center;font-family:Fraunces,Georgia,serif;font-size:clamp(1.9rem,8.4vw,8.6rem);font-weight:500;line-height:1;letter-spacing:-.07em;white-space:nowrap;background:linear-gradient(180deg,#f6efe3 55%,#c98a5f);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:1120px){.signature-info{grid-template-columns:1fr auto;row-gap:12px}.signature-pages{grid-column:1/-1;grid-row:2;justify-content:flex-start;flex-wrap:wrap;gap:8px}.signature-social{grid-column:2;grid-row:1;border:0;padding:0}.signature-location{grid-column:2;grid-row:3}}
+@media(max-width:600px){.signature-footer{padding-top:14px!important}.signature-info{grid-template-columns:1fr;justify-items:start;gap:12px;padding-bottom:12px}.signature-left{gap:11px}.signature-copyright{white-space:normal}.signature-pages{grid-column:1;grid-row:auto;gap:8px}.signature-pages a{font-size:.62rem;padding:8px 12px}.signature-social{grid-column:1;grid-row:auto;gap:10px}.signature-location{grid-column:1;grid-row:auto;justify-self:start}.signature-name{font-size:clamp(1.8rem,9vw,3.1rem);letter-spacing:-.065em;margin-top:30px}}
+.signature-footer nav>a:first-child:before{content:none!important;display:none!important}
+.signature-footer nav>a:first-child{display:grid}
+.signature-pages a:first-child{display:inline-flex;align-items:center}
