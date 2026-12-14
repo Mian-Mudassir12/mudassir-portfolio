@@ -1596,3 +1596,25 @@ dialog .x {
 .hero .who p.l,.track-hint,.hero-note{text-transform:none;letter-spacing:.04em}
 .track-hint{font-size:.9rem}
 .email-btn-group .btn{padding:14px 24px;font-size:.9rem}
+
+
+/* Portfolio polish: footer identity, ORVIA credit and accessible social icons. */
+.hero-founder{margin-top:8px!important;color:var(--mute);font:500 .72rem/1.5 "DM Mono",monospace;letter-spacing:.09em;text-transform:uppercase}
+.hero-founder a{color:var(--acc);text-decoration:none;border-bottom:1px solid rgba(217,133,91,.45)}
+.hero-founder a:hover{color:var(--fg)}
+.portfolio-footer{display:block!important;padding:clamp(28px,5vw,64px) 0 28px!important;border-top:1px solid var(--line)}
+.footer-topline,.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footer-topline{font-size:.68rem;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+.footer-wordmark{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:clamp(28px,5vw,62px) 0 clamp(24px,4vw,48px);font-family:Fraunces,Georgia,serif;font-size:clamp(3rem,12.5vw,11rem);line-height:.78;letter-spacing:-.075em;font-weight:700;text-decoration:none;color:var(--fg);white-space:nowrap}
+.footer-wordmark span{font:500 clamp(1rem,2vw,1.8rem) "DM Mono",monospace;color:var(--acc);letter-spacing:0}
+.footer-bottom{padding-top:22px;border-top:1px solid var(--line)}
+.footer-nav{display:flex;gap:clamp(12px,2vw,24px);flex-wrap:wrap}
+.footer-nav a,.footer-signoff a{color:var(--mute);text-decoration:none}
+.footer-nav a:hover,.footer-signoff a:hover{color:var(--acc)}
+.footer-social{display:flex;align-items:center;gap:10px}
+.social-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;color:var(--fg);transition:transform .2s ease,border-color .2s ease,color .2s ease}
+.social-icon svg{width:18px;height:18px}
+.social-icon span{font:700 1.05rem Inter,sans-serif}
+.social-icon:hover{transform:translateY(-3px);border-color:var(--acc);color:var(--acc)}
+.footer-signoff{margin:0!important;color:var(--mute);font-size:.68rem!important;letter-spacing:.04em}
+@media(max-width:700px){.footer-wordmark{font-size:clamp(2.7rem,12vw,5.5rem);white-space:normal;line-height:.9}.footer-bottom{align-items:flex-start;flex-direction:column}.footer-topline{align-items:flex-start;flex-direction:column}}
