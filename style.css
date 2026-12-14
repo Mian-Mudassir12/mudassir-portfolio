@@ -579,17 +579,18 @@ h1 .w:nth-child(even) {
 /* Portrait-led hero setup */
 .hero-stage {
   min-height: calc(100svh - 56px);
-  height: calc(100svh - 56px);
+  height: auto;
   justify-content: space-between;
   padding-top: 34px;
-  overflow: hidden;
+  overflow-x: clip;
+  overflow-y: visible;
   position: relative;
 }
 
 .hero-composition {
   position: relative;
   flex: 1;
-  min-height: min(69svh, 760px);
+  min-height: min(58svh, 640px);
   display: grid;
   place-items: center;
   isolation: isolate;
@@ -631,7 +632,7 @@ h1 .w:nth-child(even) {
   align-self: end;
   justify-self: center;
   width: clamp(330px, 48vw, 690px);
-  height: min(74svh, 760px);
+  height: min(62svh, 680px);
   min-height: 390px;
   overflow: visible;
   border-radius: 0;
