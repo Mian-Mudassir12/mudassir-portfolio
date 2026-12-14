@@ -1,0 +1,39 @@
+/* Shared editorial system for all secondary portfolio pages. */
+:root{--bg:#14110e;--fg:#f4efe6;--acc:#d9855b;--mute:#a29a8c;--line:rgba(244,239,230,.14);--panel:rgba(255,255,255,.035)}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 82% 12%,rgba(217,133,91,.09),transparent 34%),var(--bg);color:var(--fg);font:400 16px/1.7 Inter,system-ui,Arial,sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none;transition:color .2s ease,border-color .2s ease,background .2s ease}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,76px)}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--line);background:rgba(20,17,14,.88);backdrop-filter:blur(18px);font:500 .7rem/1.4 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+nav>a:first-child{display:flex;align-items:center;gap:12px;font-size:.76rem;color:var(--fg)}
+nav>a:first-child:before{content:"MS";display:grid;place-items:center;width:36px;height:36px;border:1px solid rgba(217,133,91,.55);border-radius:50%;color:var(--acc);font:500 .78rem "DM Mono",monospace;box-shadow:0 0 24px rgba(217,133,91,.12)}
+nav .links{display:flex;align-items:center;gap:clamp(12px,2vw,28px);flex-wrap:wrap}
+nav .links a:last-child{padding:10px 16px;border-radius:99px;background:var(--acc);color:#17110d}
+main{padding:clamp(64px,9vw,120px) 0}
+.kicker{color:var(--acc);font:500 .68rem/1.4 "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(3rem,7vw,6.5rem);line-height:.98;letter-spacing:-.045em;max-width:14ch;margin-bottom:26px}
+h1 em,h2 em{color:var(--acc);font-style:italic}
+h2{font-family:Fraunces,Georgia,serif;font-size:clamp(1.65rem,3vw,2.35rem);font-weight:500;letter-spacing:-.025em;margin:54px 0 16px}
+p{max-width:68ch;margin-bottom:18px;color:#d0c8bc}
+main>p:not(.kicker):first-of-type{font-size:clamp(1.05rem,1.6vw,1.28rem);color:#c5bbae;max-width:64ch}
+.mute{color:var(--mute)}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 32px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:7px 13px;background:var(--panel);font:500 .65rem/1.4 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#c9bfb1}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:42px}
+.card{display:block;min-height:210px;text-decoration:none;padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(217,133,91,.55);background:linear-gradient(145deg,rgba(217,133,91,.10),rgba(255,255,255,.015))}
+.card .kicker{font-size:.62rem;margin-bottom:14px}
+.card h2{margin:0 0 12px;font-size:clamp(1.35rem,2.2vw,1.9rem)}
+.card p:last-child{margin:0;font-size:.92rem}
+.cta{margin-top:72px;padding:34px;border:1px solid rgba(217,133,91,.28);border-radius:18px;background:radial-gradient(ellipse at 100% 0,rgba(217,133,91,.13),transparent 50%),var(--panel)}
+.cta p{font-family:Fraunces,Georgia,serif;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.2;max-width:24ch;color:var(--fg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(217,133,91,.7);border-radius:99px;padding:12px 20px;text-decoration:none;margin:8px 10px 0 0;color:var(--fg);font:500 .78rem "DM Mono",monospace}
+.btn:first-of-type{background:var(--acc);color:#17110d;border-color:var(--acc)}
+.btn:hover{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+footer{display:grid;grid-template-columns:1.2fr 1fr 1fr;align-items:center;gap:22px;padding:30px 0 36px;border-top:1px solid var(--line);color:var(--mute);font:500 .66rem/1.7 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+footer span:first-child{color:var(--fg)}
+footer .footer-links{display:flex;gap:18px;flex-wrap:wrap}
+footer .footer-social{display:flex;justify-content:flex-end;gap:16px}
+@media(max-width:700px){nav{align-items:flex-start;flex-direction:column}nav .links{gap:12px 18px}.cards{grid-template-columns:1fr}main{padding:58px 0}footer{grid-template-columns:1fr;gap:14px}footer .footer-social{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
