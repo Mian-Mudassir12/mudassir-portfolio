@@ -9,6 +9,17 @@
 - [LinkedIn](https://www.linkedin.com/in/mudassir-shahbaz): Professional profile of Muhammad Mudassir Shahbaz.
 - [Himalayas](https://himalayas.app/@muhammadmudassirshah1): Remote work profile of Muhammad Mudassir Shahbaz.
 
+## Official pages
+
+- [About Muhammad Mudassir Shahbaz](https://www.mudassirshahbaz.me/about/): About page on the official portfolio. Muhammad Mudassir Shahbaz, also known as Mudassir Shahbaz, Mian Mudassir Shahbaz and Mian Mudassir.
+- [Services](https://www.mudassirshahbaz.me/services/): Services by Muhammad Mudassir Shahbaz, React websites, WordPress and WooCommerce stores, Shopify stores, business systems and automations.
+- [Work](https://www.mudassirshahbaz.me/work/): Selected work by Muhammad Mudassir Shahbaz.
+- [Peace In War Clothing](https://www.mudassirshahbaz.me/work/peace-in-war-clothing/): Live WordPress and WooCommerce clothing store.
+- [Allied School Management System](https://www.mudassirshahbaz.me/work/allied-school/): School portal for fees, students, teachers, attendance and announcements.
+- [Kah-Nur Attendance System](https://www.mudassirshahbaz.me/work/kah-nur-attendance/): Biometric and QR attendance system with reports.
+- [Golden Harvest Foundation](https://www.mudassirshahbaz.me/work/golden-harvest/): React website for a charitable foundation.
+- [Milk Pricing and Management System](https://www.mudassirshahbaz.me/work/milk-pricing/): Dairy pricing, farmer ledgers and billing software.
+
 ## Services
 
 - Custom websites with React, Node.js, and modern JavaScript
