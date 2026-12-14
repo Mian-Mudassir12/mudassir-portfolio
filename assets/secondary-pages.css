@@ -166,3 +166,31 @@ html,body{overflow-x:clip}
   .signature-social a{width:38px;height:38px}
   .signature-name{font-size:clamp(1.55rem,8.8vw,2rem)}
 }
+
+/* Mobile footer tidy pass. Mobile only, desktop untouched. */
+@media (max-width: 767px) {
+  .signature-footer { padding: 30px 20px 22px !important; }
+  .signature-info { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; padding-bottom: 22px; }
+  .signature-left { flex-direction: column; align-items: center; gap: 11px; }
+  .signature-copyright { border-left: 0; padding-left: 0; font-size: .74rem; white-space: normal; line-height: 1.5; }
+  .signature-pages { justify-content: center !important; flex-wrap: wrap !important; gap: 8px !important; max-width: 302px; }
+  .signature-pages a { padding: 9px 13px; font-size: .62rem; }
+  .signature-social { justify-content: center; flex-wrap: nowrap; gap: 12px; }
+  .signature-social a { width: 40px !important; height: 40px !important; }
+  .signature-location { justify-self: center; text-align: center; font-size: .66rem; letter-spacing: .1em; }
+  .signature-name { font-size: clamp(1.7rem, 8.8vw, 2.4rem) !important; margin-top: 22px !important; white-space: nowrap; }
+  .signature-info { border-bottom: 0; }
+  .signature-info:after { content: none !important; display: none !important; }
+  .signature-copyright { text-transform: uppercase; letter-spacing: .06em; }
+  .signature-pages, .signature-social { flex-direction: row !important; position: static !important; background: transparent !important; backdrop-filter: none !important; border: 0 !important; padding: 0 !important; }
+  .signature-pages a:last-child { background: transparent; color: #e8dfd2; }
+  .signature-pages a:first-child:before, .signature-social a:first-child:before { content: none !important; display: none !important; }
+}
+@media (max-width: 379px) {
+  .signature-footer { padding: 26px 16px 20px !important; }
+  .signature-pages { max-width: 292px; gap: 7px !important; }
+  .signature-pages a { padding: 8px 10px; font-size: .58rem; }
+  .signature-social { gap: 9px; }
+  .signature-social a { width: 38px !important; height: 38px !important; }
+  .signature-name { font-size: clamp(1.5rem, 8.8vw, 1.9rem) !important; }
+}
