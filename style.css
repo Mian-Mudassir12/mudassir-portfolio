@@ -1755,3 +1755,42 @@ html,body{overflow-x:clip}
 .signature-info:after{content:none!important;display:none!important}
 nav.signature-pages:before,nav.signature-pages:after,nav.signature-social:before,nav.signature-social:after{content:none!important;display:none!important}
 .signature-name{background:linear-gradient(180deg,#f6efe3 55%,#c98a5f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent;color:transparent!important}
+
+/* Responsive refinement pass. Tablet and mobile only, desktop above 1023px untouched. */
+@media (max-width: 1023px) {
+  .hero-name { max-width: 96vw; }
+  .portrait-shell { width: clamp(300px, 56vw, 560px); }
+  nav .mid { gap: clamp(14px, 2.4vw, 28px); }
+}
+@media (max-width: 767px) {
+  .hero-stage { padding-top: 26px; }
+  .hero-composition { min-height: 52svh; }
+  .hero-name { font-size: clamp(2.55rem, 13.2vw, 5.2rem); top: 40%; width: 100%; }
+  .portrait-shell { width: min(80vw, 400px); height: 46svh; min-height: 300px; }
+  .hero-note { right: 0; bottom: 1%; font-size: .68rem; line-height: 1.7; text-align: right; }
+  .hero-stage .who { gap: 20px; }
+  .hero-stage .btns { gap: 10px; }
+  .btns .btn { flex: 1 1 0; justify-content: center; align-items: center; text-align: center; min-height: 54px; padding: 14px 12px; }
+  .nav-toggle { width: 44px; height: 44px; }
+  .mobile-link { padding-block: 14px; font-size: 1.05rem; }
+  .mobile-cta { min-height: 52px; display: flex; align-items: center; justify-content: center; }
+  h2 { font-size: clamp(2.4rem, 11vw, 4.5rem); }
+  .clean-form input, .clean-form select, .clean-form textarea { font-size: 16px; min-height: 50px; width: 100%; }
+  .clean-form textarea { min-height: 130px; }
+  #form-submit-btn { width: 100%; justify-content: center; min-height: 54px; }
+  .signature-social { flex-wrap: nowrap; }
+  .signature-name { white-space: nowrap; }
+}
+@media (max-width: 379px) {
+  .hero-name { font-size: clamp(2.25rem, 12.6vw, 3rem); }
+  .portrait-shell { width: min(84vw, 320px); min-height: 270px; }
+  .hero-note { font-size: .62rem; }
+  .btns .btn { padding: 13px 8px; font-size: .68rem; }
+  .signature-pages a { padding: 8px 10px; }
+  .signature-social { gap: 8px; }
+  .signature-social a { width: 38px; height: 38px; }
+  .signature-name { font-size: clamp(1.55rem, 8.8vw, 2rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .run div { animation: none; }
+}
