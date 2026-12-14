@@ -89,3 +89,22 @@ nav .links a:not(:last-child):hover{color:#f0b27e}
 nav .links a:not(:last-child):hover:after{right:0}
 .project-visual img{object-position:top center}
 @media(max-width:700px){.secondary-wordmark{font-size:clamp(1.55rem,8.6vw,3rem)!important;white-space:nowrap!important}.secondary-footer .footer-links a{padding:8px 12px}}
+
+/* Footer repair: compact solid block matching homepage. */
+html,body{overflow-x:clip}
+.secondary-footer{position:relative;background:#100d0a;padding:26px 0 20px!important;border-top:1px solid rgba(225,157,105,.25);overflow:hidden}
+.secondary-wordmark{margin:26px 0 24px!important;font-size:clamp(1.8rem,6.2vw,6.8rem)!important;line-height:1!important;padding-bottom:.1em}
+.secondary-footer-bottom{flex-wrap:nowrap}
+.secondary-footer .footer-links{flex-wrap:nowrap;gap:6px!important}
+.secondary-footer .footer-links a{padding:8px 13px;white-space:nowrap}
+.secondary-footer .footer-social{flex-wrap:nowrap;gap:10px}
+@media(max-width:900px){.secondary-footer-bottom{flex-wrap:wrap}.secondary-footer .footer-links{flex-wrap:wrap}}
+@media(max-width:700px){.secondary-wordmark{font-size:8vw!important;margin:22px 0 20px!important}}
+.secondary-wordmark{background:linear-gradient(180deg,#f6efe3 55%,#c98a5f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent;color:transparent!important}
+.secondary-wordmark span{-webkit-text-fill-color:var(--acc)}
+.secondary-footer{max-width:100%}
+.secondary-wordmark{font-size:clamp(1.7rem,5.1vw,6rem)!important;max-width:100%}
+@media(max-width:700px){.secondary-wordmark{font-size:7.6vw!important}}
+.secondary-footer-bottom{flex-wrap:wrap;row-gap:16px}
+.secondary-signoff{margin-left:auto}
+.secondary-footer{padding-left:6px!important;padding-right:6px!important}
