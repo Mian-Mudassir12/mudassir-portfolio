@@ -1823,3 +1823,14 @@ nav.signature-pages:before,nav.signature-pages:after,nav.signature-social:before
   .signature-social a { width: 38px !important; height: 38px !important; }
   .signature-name { font-size: clamp(1.5rem, 8.8vw, 1.9rem) !important; }
 }
+
+/* Anchor landing: heading just below sticky nav, section padding unchanged on normal scroll. */
+#about, #tech-section, #contact { scroll-margin-top: calc(28px - clamp(90px, 13vw, 190px)); }
+#planner { scroll-margin-top: calc(28px - clamp(90px, 13vw, 190px) - clamp(40px, 6vw, 80px) - clamp(24px, 4vw, 48px)); }
+#services { scroll-margin-top: 28px; }
+#work { scroll-margin-top: -62px; }
+@media (max-width: 767px) {
+  #about, #tech-section, #contact { scroll-margin-top: calc(20px - clamp(90px, 13vw, 190px)); }
+  #planner { scroll-margin-top: calc(20px - clamp(90px, 13vw, 190px) - clamp(40px, 6vw, 80px) - clamp(24px, 4vw, 48px)); }
+  #services { scroll-margin-top: 20px; }
+}
