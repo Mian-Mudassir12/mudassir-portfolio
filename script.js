@@ -449,7 +449,7 @@
         .to('.portrait-shell', { x: () => -window.innerWidth * 0.245, scale: 0.88, y: 0, ease: 'none' }, 0)
         .to('.hero-name', { x: () => window.innerWidth * 0.2, scale: 1, fontSize: '7.4vw', top: '48%', textAlign: 'left', ease: 'none' }, 0)
         .to('.hero-note', { x: 40, opacity: 0.45, ease: 'none' }, 0)
-        .to('.hero-stage .who', { opacity: 0, y: 20, ease: 'none' }, 0);
+        .to('.hero-stage .who', { opacity: 0, ease: 'none', duration: 0.3 }, 0.7);
     }
 
     $$('h2 .w>span').forEach((s, i) => {
